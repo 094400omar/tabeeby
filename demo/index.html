@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tabeeby · Clinic demo</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef4f1;color:#183b34;font:16px/1.5 system-ui,sans-serif}main{max-width:920px;margin:auto;padding:28px 20px}header{border-bottom:2px solid #185e51;padding-bottom:15px}h1{font-size:40px;margin:0}h2{margin:0 0 12px}section{background:white;border:1px solid #ccdcd5;border-radius:12px;margin:18px 0;padding:20px}.fields{display:flex;flex-wrap:wrap;gap:12px;align-items:end}label{display:grid;gap:4px}select,input,button{font:inherit;padding:8px;border:1px solid #8aa69a;border-radius:6px}button{background:#145d4e;color:white;cursor:pointer}article{border-top:1px solid #dae4df;padding:12px 0}article button,article input{margin:6px 8px 0 0}#message{font-weight:600}small{color:#46675b}p{margin:6px 0}
+</style><main><header><h1>Tabeeby</h1><small>Local clinic demo · Use fictional information only</small></header>
+<section><div class="fields"><label>View<select id="role"><option>Doctor</option><option>Patient</option></select></label><label>Doctor<select id="doctor"></select></label><label id="patientLabel">Patient<select id="patient"></select></label></div></section>
+<section id="booking" hidden><h2>Book a visit</h2><div class="fields"><label>Date<input type="date" id="day"></label><label>Available time<select id="time"></select></label><button id="book">Book visit</button></div></section>
+<p role="status" id="message"></p><button id="retry" hidden>Retry loading</button>
+<section><h2 id="title">Doctor schedule</h2><label>Status<select id="filter"><option>All</option><option>Booked</option><option>Completed</option><option>Cancelled</option></select></label><p id="summary"></p><div id="visits"></div></section></main><script type="module" src="./ui.mjs"></script></html>
